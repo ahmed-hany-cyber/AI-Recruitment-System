@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Database - Contains candidate data
+database/candidates.db
+database/*.db
+
+# Environment Variables
+.env
+
+# Uploaded CVs - Private Data
+data/cvs/
+
+# Temporary Files
+*.tmp
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
