@@ -43,3 +43,11 @@ Ai/
 ├── data/
 ├── app.py
 └── README.md   
+
+---
+
+## 📸 Application Screenshots
+
+### Main Dashboard
+
+![AI Recruitment System Dashboard](screenshots/dashboard.png)
