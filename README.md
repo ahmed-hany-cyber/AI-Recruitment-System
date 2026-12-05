@@ -48,8 +48,22 @@ Ai/
 
 ---
 
+---
+
 ## 📸 Application Screenshots
 
-### Main Dashboard
+### 1. Main Dashboard
 
 ![AI Recruitment System Dashboard](screenshots/dashboard.png)
+
+### 2. Candidates Dashboard
+
+![Candidates Dashboard](screenshots/candidates_dashboard.png)
+
+### 3. Job Management
+
+![Job Management](screenshots/job_management.png)
+
+### 4. PDF Report Preview
+
+![PDF Report Preview](screenshots/pdf_report_preview.png)
